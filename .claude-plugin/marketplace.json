@@ -1,0 +1,14 @@
+{
+  "name": "qr-code",
+  "description": "QR code plugin for Claude.",
+  "owner": {
+    "name": "Ivan Hidzhov"
+  },
+  "plugins": [
+    {
+      "name": "qr-code",
+      "source": "./",
+      "description": "Make QR codes as PNG or SVG, in any size up to print."
+    }
+  ]
+}

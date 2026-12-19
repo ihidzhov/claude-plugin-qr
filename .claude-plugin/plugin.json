@@ -1,0 +1,12 @@
+{
+  "name": "qr-code",
+  "version": "0.1.0",
+  "description": "Make QR codes as PNG or SVG for links, text, Wi-Fi, email, phone, SMS, map locations and contact cards, in any size up to print, with no extra packages.",
+  "author": {
+    "name": "Ivan Hidzhov"
+  },
+  "repository": "https://github.com/ihidzhov/claude-plugin-qr",
+  "license": "Apache-2.0",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["qr", "qr-code", "png", "svg", "wifi", "vcard"]
+}
