@@ -8,7 +8,7 @@
     {
       "name": "qr-code",
       "source": "./",
-      "description": "Make QR codes as PNG or SVG, in any size up to print."
+      "description": "Designed QR codes as PNG or SVG, with styles, gradients, logo and caption."
     }
   ]
 }
